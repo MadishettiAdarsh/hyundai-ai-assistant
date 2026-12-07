@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-navy-950 text-slate-100 font-sans;
+  }
+}
+
+/* Custom dark automotive scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060b16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #22386b;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #335296;
+}
+
+/* Markdown formatting inside AI chat bubbles */
+.ai-markdown h1,
+.ai-markdown h2,
+.ai-markdown h3 {
+  @apply font-semibold text-white mt-3 mb-1.5;
+}
+
+.ai-markdown h1 {
+  @apply text-lg;
+}
+
+.ai-markdown h2 {
+  @apply text-base;
+}
+
+.ai-markdown h3 {
+  @apply text-sm text-slate-200;
+}
+
+.ai-markdown p {
+  @apply mb-2.5 leading-relaxed text-slate-200 last:mb-0;
+}
+
+.ai-markdown ul,
+.ai-markdown ol {
+  @apply mb-2.5 pl-5 space-y-1 text-slate-200;
+}
+
+.ai-markdown ul {
+  @apply list-disc;
+}
+
+.ai-markdown ol {
+  @apply list-decimal;
+}
+
+.ai-markdown strong {
+  @apply font-semibold text-white;
+}
+
+.ai-markdown code {
+  @apply bg-navy-950/80 text-blue-300 px-1.5 py-0.5 rounded text-xs;
+}
+
+.ai-markdown table {
+  @apply w-full border-collapse my-3 text-xs;
+}
+
+.ai-markdown th,
+.ai-markdown td {
+  @apply border border-navy-600/70 px-2.5 py-1.5 text-left;
+}
+
+.ai-markdown th {
+  @apply bg-navy-900 text-white font-semibold;
+}
